@@ -2,7 +2,7 @@
 
 Run this audit **before** sending a single direct message. When a hiring manager opens your LinkedIn profile or PDF resume, you have roughly **6–10 seconds** to prove role fit and quantified impact.
 
-> Automated free checks: [AI Resume & ATS Checker](https://keynovaglobal.com/free-tools/ats-checker) · [LinkedIn Profile Grader](https://keynovaglobal.com/free-tools/linkedin-analyzer) · [Job-Description Match Checker](https://keynovaglobal.com/free-tools/job-match-checker)
+> Automated free checks: [AI Resume & ATS Checker](https://keynovaglobal.com/career-tools/ats-checker) · [LinkedIn Profile Grader](https://keynovaglobal.com/career-tools/linkedin-analyzer) · [Job-Description Match Checker](https://keynovaglobal.com/career-tools/job-match-checker)
 
 ---
 
