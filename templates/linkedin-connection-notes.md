@@ -2,7 +2,7 @@
 
 LinkedIn caps standard connection notes at **300 characters** (200 characters on some free accounts). Aim for **180–260 characters** so every word displays without truncation and reads like a peer reaching out — never a desperate mass-blast.
 
-> Need customized notes generated automatically from your exact metric? Try the free [Outreach Message Generator](https://keynovaglobal.com/free-tools/outreach-message-generator).
+> Need customized notes generated automatically from your exact metric? Try the free [Outreach Message Generator](https://keynovaglobal.com/career-tools/outreach-message-generator).
 
 ---
 
@@ -38,4 +38,4 @@ LinkedIn caps standard connection notes at **300 characters** (200 characters on
 ### Sending Guardrails
 - Replace every `{{Placeholder}}` with a real fact from the hiring manager's profile or company announcement.
 - Never attach a resume in the connection note itself.
-- Keep your LinkedIn headline keyword-rich and proof-led so clicking your name immediately validates the note. Run the free [LinkedIn Profile Grader](https://keynovaglobal.com/free-tools/linkedin-analyzer) before launching outreach.
+- Keep your LinkedIn headline keyword-rich and proof-led so clicking your name immediately validates the note. Run the free [LinkedIn Profile Grader](https://keynovaglobal.com/career-tools/linkedin-analyzer) before launching outreach.

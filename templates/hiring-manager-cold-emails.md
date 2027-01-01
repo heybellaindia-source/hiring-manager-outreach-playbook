@@ -2,7 +2,7 @@
 
 Hiring managers scan emails on their phones in under 8 seconds. Every template below stays under **130 words**, leads with relevance, supplies **one quantified win**, and closes with a frictionless question.
 
-> Companion free tool: [Keynova Outreach Message Generator](https://keynovaglobal.com/free-tools/outreach-message-generator) · Full guide: [How to Message Hiring Managers Directly](https://keynovaglobal.com/guides/how-to-message-hiring-managers-directly-linkedin-email)
+> Companion free tool: [Keynova Outreach Message Generator](https://keynovaglobal.com/career-tools/outreach-message-generator) · Full guide: [How to Message Hiring Managers Directly](https://keynovaglobal.com/guides/how-to-message-hiring-managers-directly-linkedin-email)
 
 ---
 
